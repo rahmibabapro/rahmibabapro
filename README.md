@@ -10,9 +10,28 @@
 
   <br><br>
 
-  <a href="https://github.com/rahmibabapro/atrium">atrium</a>
+  <a href="https://github.com/rahmibabapro/AgeOfMC">AgeOfMC</a>
   &nbsp;·&nbsp;
-  <a href="https://github.com/rahmibabapro?tab=repositories">projects</a>
+  <a href="https://github.com/rahmibabapro/WorldPainter-v2">WorldPainter v2</a>
   &nbsp;·&nbsp;
-  <a href="https://github.com/users/rahmibabapro/projects/1">board</a>
+  <a href="https://github.com/rahmibabapro/atrium">Atrium</a>
 </div>
+
+## Selected work
+
+| Area | Canonical project | What it contains |
+| --- | --- | --- |
+| Minecraft network | [AgeOfMC](https://github.com/rahmibabapro/AgeOfMC) | The primary monorepo for the network, plugins, deployment material and project documentation. |
+| World creation | [WorldPainter v2](https://github.com/rahmibabapro/WorldPainter-v2) | The active WorldPainter fork and performance work. |
+| Community platform | [Atrium](https://github.com/rahmibabapro/atrium) | A self-hostable community platform and site foundation. |
+| Commercial content | [AgeTexture](https://github.com/rahmibabapro/ageofmc-agetexture) | Standalone Minecraft content and resource-pack platform. |
+
+## Project collections
+
+- **AgeOfMC ecosystem:** [knowledge base](https://github.com/rahmibabapro/ageofmc-knowledge), [automation](https://github.com/rahmibabapro/ageofmc-automation), [commercial SDK](https://github.com/rahmibabapro/ageofmc-commercial-sdk), and [licensing service](https://github.com/rahmibabapro/ageofmc-license-service).
+- **Creative work:** [EmoteEngine content](https://github.com/rahmibabapro/emoteengine-content), [marketplace designs](https://github.com/rahmibabapro/marketplace-thread-designs), and [Skript archive](https://github.com/rahmibabapro/minecraft-skript-archive).
+- **Experiments and utilities:** [Lynxboard](https://github.com/rahmibabapro/lynxboard), [HorizonLite](https://github.com/rahmibabapro/HorizonLite), and [AOM Site](https://github.com/rahmibabapro/aom-site).
+
+## Repository policy
+
+Each project has one active canonical repository. Superseded copies are preserved as archived history, never used as active development targets. Large independent products and third-party forks stay separate so their licensing, release history and contribution paths remain clear.
