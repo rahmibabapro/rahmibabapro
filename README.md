@@ -21,7 +21,7 @@
 
 | Area | Canonical project | What it contains |
 | --- | --- | --- |
-| Minecraft network | [AgeOfMC](https://github.com/rahmibabapro/AgeOfMC) | The sole canonical repository for the network, plugins, products, services, automation and documentation. |
+| Game platform | [AgeOfMC](https://github.com/rahmibabapro/AgeOfMC) | The sole canonical repository for the network, plugins, products, services, automation and documentation. |
 | World creation | [WorldPainter v2](https://github.com/rahmibabapro/WorldPainter-v2) | The active WorldPainter fork and performance work. |
 | Community platform | [Atrium](https://github.com/rahmibabapro/atrium) | A self-hostable community platform and site foundation. |
 
